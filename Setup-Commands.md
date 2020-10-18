@@ -25,3 +25,6 @@ Run this from root for the first time.
 ```bash
 cd frontend; npm i && npm run dev
 ```
+
+### Evironment vars. 
+Create a `.env` file taking reference from `.env-example` inside frontend directory and add your WordPress Site URL ( for local development put `http://localhost:8020` as your WordPress URL)
