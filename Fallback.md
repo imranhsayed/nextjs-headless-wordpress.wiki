@@ -1,6 +1,10 @@
-Fallback True
+- Fallback True
+
 https://nextjs.org/docs/basic-features/data-fetching#fallback-true
-Fallback False
+
+- Fallback False
+
 https://nextjs.org/docs/basic-features/data-fetching#fallback-false
-Fallback Blocking
+
+- Fallback Blocking
 https://nextjs.org/blog/next-10#blocking-fallback-for-getstaticpaths
