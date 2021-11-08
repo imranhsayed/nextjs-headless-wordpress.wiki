@@ -18,7 +18,7 @@ docker logs -f container-name
 
 3. Login to SSH and wp cli.
 ```
-docker exec -it image-name bash // e.g. docker exec -it backend_wordpress_1 bash
+docker exec -it container-name bash // e.g. docker exec -it backend_wordpress_1 bash
 wp
 ```
 
